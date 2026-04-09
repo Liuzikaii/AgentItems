@@ -1,6 +1,8 @@
 # DIY
-.env
+**/.env
+**/output/**
 .idea
+.vscode/**
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
@@ -139,7 +141,7 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
+demo/.env
 .envrc
 .venv
 env/
